@@ -1,0 +1,43 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  cosmos: "https://ecopunk.org/ontology/cosmos#"
+  qudt: "http://qudt.org/schema/qudt/"
+  unit: "http://qudt.org/vocab/unit/"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/cosmos/celestial-moon"
+"@type":
+  - "HypermediaAssetManifest"
+  - "cosmos:NaturalCosmicBody"
+schema_version: "yaml-ld-q42/v2"
+name: "celestial-moon"
+slug: "celestial-moon"
+title: "Celestial Moon (Luna)"
+iau_designation: "Moon (IAU Earth I / Luna)"
+domain: "cosmos"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+unit_scale_note: "Authored on unit host frame (R=1.0 m) scaled at runtime via OcsFrameNode.radius_m = 1737400.0 m"
+physical_parameters_si:
+  reference_radius_m: 1737400.0
+  reference_mass_kg: 7.342e+22
+  sidereal_spin_period_s: 2360591.5
+  axial_obliquity_deg: 6.687
+representation_profiles:
+  - "film"
+  - "open_world_game"
+  - "cartoon"
+multiscale_strata:
+  L0_Continuum: "selenodetic_mascon_regolith_m64"
+  L1_RigidArticulated: "skl2_tidally_locked_libration_frame"
+  L2_SoftBodyFluid: "solid_body_tidal_love_number_deformation"
+  L3_MolecularChemical: "anorthosite_ilmenite_basalt_regolith_silicates"
+  L4_CellularBiological: "abiotic_space_weathering_nanophase_fe0"
+  L5_EcologicalGeomorphic: "impact_basins_maria_and_polar_cold_traps"
+  L6_QuantumPhysics: "solar_wind_sputtering_and_opposition_surge"
