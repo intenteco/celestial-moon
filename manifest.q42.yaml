@@ -41,3 +41,13 @@ multiscale_strata:
   L4_CellularBiological: "abiotic_space_weathering_nanophase_fe0"
   L5_EcologicalGeomorphic: "impact_basins_maria_and_polar_cold_traps"
   L6_QuantumPhysics: "solar_wind_sputtering_and_opposition_surge"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:a960ded9d345aab4a31727f84044faa9af3c3a38fa70188ee9f0eda136c1869f"
+  pre_upgrade_sha256: "a960ded9d345aab4a31727f84044faa9af3c3a38fa70188ee9f0eda136c1869f"
