@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 37184,
-    "path": "\\\\?\\C:\\github\\synth\\production\\celestial-moon-space03-r3\\celestial-moon.10d",
+    "path": "\\/?/<workspace>/synth/production/celestial-moon-space03-r3/celestial-moon.10d",
     "sha256": "ee07e2c16794a9c1559e3298891a8ed7b750300cd37224b7870e8da69f800409"
   },
   "textures": {

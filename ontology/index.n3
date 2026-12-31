@@ -1,9 +1,9 @@
-@prefix qualia: <https://qualiadb.org/ontology/> .
-@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix cosmos: <https://ns.civics.au/cosmos#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/cosmos/celestial-moon>
+<https://ns.civics.au/eco-intent/entity/cosmos/celestial-moon>
     a cosmos:NaturalCosmicBody ;
     dct:title "Celestial Moon (Luna)" ;
     dct:creator "Timothy Charles Holborn" ;

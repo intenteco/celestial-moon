@@ -1,7 +1,7 @@
 {
   "slug": "celestial-moon",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\celestial-moon",
+  "local_path": "<workspace>\eco-intent\\celestial-moon",
   "target_github_repo": "https://github.com/intenteco/celestial-moon",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",

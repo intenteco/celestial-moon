@@ -1,10 +1,10 @@
-@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix cosmos: <https://ns.civics.au/cosmos#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/cosmos/celestial-moon>
+<https://ns.civics.au/eco-intent/entity/cosmos/celestial-moon>
     a cosmos:NaturalCosmicBody ;
     cosmos:iauDesignation "Moon (IAU Earth I / Luna)" ;
     ecopunk:domesticationStatus "natural_cosmic_phenomenon" ;
@@ -13,7 +13,7 @@
     cosmos:axialObliquityDeg "6.687"^^xsd:double .
 
 {
-    <https://ecopunk.org/entity/cosmos/celestial-moon> cosmos:solarWindDynamicPressureNpa ?pdyn .
+    <https://ns.civics.au/eco-intent/entity/cosmos/celestial-moon> cosmos:solarWindDynamicPressureNpa ?pdyn .
 } => {
-    <https://ecopunk.org/entity/cosmos/celestial-moon> cosmos:drivesMagnetopauseCompressionMorph <https://ecopunk.org/entity/cosmos/celestial-moon#morph_dynamic_compression> .
+    <https://ns.civics.au/eco-intent/entity/cosmos/celestial-moon> cosmos:drivesMagnetopauseCompressionMorph <https://ns.civics.au/eco-intent/entity/cosmos/celestial-moon#morph_dynamic_compression> .
 } .
